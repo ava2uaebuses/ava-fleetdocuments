@@ -10,8 +10,8 @@
  * 4. Paste the Web App URL + the same secret into the app Cloud Settings
  */
 
-const DRIVE_FOLDER_ID = '1pNpQTA9QJkUZIr2M0FXX1FMlIaqWD3k0';
-const SYNC_SECRET = 'Avauae@12345'; // REQUIRED — must match Cloud Settings in the app
+const DRIVE_FOLDER_ID = 'YOUR_FOLDER_ID_HERE';
+const SYNC_SECRET = ''; // REQUIRED — must match Cloud Settings in the app
 
 const TABS = {
   drivers:   ['id', 'name', 'docNumber', 'phone', 'whatsapp', 'issueDate', 'expiryDate', 'dutyStart', 'dutyStop', 'driveUrl', 'updatedAt'],
